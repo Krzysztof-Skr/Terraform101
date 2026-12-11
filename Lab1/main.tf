@@ -1,8 +1,7 @@
-
-resource "random_string" "suffix" {
+resource "random_string" "sufix" {
   length = 6
 }
 
 locals {
-  envi_prefix = "${var.app_name}-${var.envi_name}-${random_string.suffix.result}"
+  environment_prefix = "${var.appli_name}-${var.envir_name}-${random_string.sufix.result}"
 }

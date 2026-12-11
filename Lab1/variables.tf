@@ -1,10 +1,6 @@
-variable "app_name" {
-  type = string
+variable "appli_name" {
+
 }
-variable "envi_name" {
-  type = string
-}
-variable "api_key" {
-  type      = string
-  sensitive = true
+variable "envir_name" {
+
 }
